@@ -16,6 +16,8 @@ in 4 KB of Python, 1 December 2026" bounty, $250 in USDC.
 MAKEFUN_ENV_URL=<env url> python3 main.py
 ```
 
+The engine's whole-trial clock is spent as a fixed node budget, so a live trial and its replay play the same games, move for move.
+
 The engine plays its trial against the make.fun env, one game after another.
 
 ---
